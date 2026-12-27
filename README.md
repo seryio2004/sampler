@@ -2,6 +2,8 @@
 
 Mi idea con este proyecto es tener una pequeña máquina para hacer ritmos con las manos: pulsar un pad, escribir unos pasos, añadir un bajo y jugar con los efectos. Una Raspberry Pi, botones, potenciómetros y una pantalla pequeña. El ordenador sirve para preparar y arrancar el programa; después, el montaje tiene sus propios controles para tocar.
 
+> 📖 **Cómo lo construí:** el proceso completo, con fotos, vídeo, las piezas impresas en 3D en un visor interactivo y los esquemas de conexiones, está en mi blog: [Sampler casero con Raspberry Pi, impresión 3D y C](https://continuousdisintegration.com/posts/sampler-raspberry-pi/) · [English version](https://continuousdisintegration.com/en/posts/sampler-raspberry-pi/)
+
 Aquí están tanto la primera demo como la versión en C y una variante con secuencias más largas. Para empezar con el sampler de 16 pasos, lo que hay que compilar y ejecutar es **`sampler-c`**, desde la raíz de este repositorio.
 
 ## De la primera demo a la versión actual
@@ -205,3 +207,7 @@ El ruido de audio tiene su propio [documento de diagnóstico](docs/diagnostico_a
 - [`digitone_tribe64/README.md`](digitone_tribe64/README.md): instrucciones de la variante de 64 pasos y del visor HDMI.
 
 Las pruebas con hardware simulado ayudan a revisar el programa. El sonido, el cableado y la respuesta al tocar se comprueban en el montaje físico.
+
+## Constrúyelo y licencia
+
+Las piezas 3D y la lista de materiales con costes orientativos están en [`hardware/`](hardware/README.md). El código y los STL se publican con [licencia MIT](LICENSE); los bancos de sonido incluidos son CC0.
